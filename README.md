@@ -30,7 +30,7 @@
 ```yaml
 name       : Raghavendra Arella
 location   : India
-education  : B.Tech Engineering - 2nd Year
+education  : B.Tech Engineering - 3rd Year
 role       : Web Developer & Freelancer
 focus      : Web Development | AI/ML Projects
 currently  : Learning React & Node.js/Express
